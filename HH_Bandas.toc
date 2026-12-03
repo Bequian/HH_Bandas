@@ -1,0 +1,20 @@
+## Interface: 16001
+## Title: |cffff8000HH|r Bandas
+## Notes: Inscripción y organización de bandas (10/20/40) para la hermandad HustlinHitmans. Lider, Mano derecha y Oficial tienen además el panel del líder.
+## Notes-esES: Inscripción y organización de bandas (10/20/40) para la hermandad HustlinHitmans. Lider, Mano derecha y Oficial tienen además el panel del líder.
+## Author: Angelo Benvenuto
+## Version: 1.2.0
+## X-License: MIT
+## Category: Raid
+## IconTexture: Interface\AddOns\HH_Bandas\Media\icon
+## AddonCompartmentFunc: HHBandas_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: HHBandas_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: HHBandas_OnAddonCompartmentLeave
+## SavedVariables: HHBandasDB
+## SavedVariablesPerCharacter: HHBandasChar
+
+Core.lua
+UI.lua
+Lider.lua
+LiderUI.lua
+Minimap.lua
